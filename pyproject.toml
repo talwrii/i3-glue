@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "i3-glue"
-version = "0.1.0"
-description = "Glue open i3 windows together into stacked containers, by WM class"
+version = "1.0.0"
+description = "Glue open i3 windows together into stacked containers by WM class"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.8"
