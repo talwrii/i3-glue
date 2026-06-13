@@ -1,0 +1,18 @@
+[build-system]
+requires = [ "setuptools>=68.0",]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "i3-glue"
+version = "0.1.0"
+description = "Glue open i3 windows together into stacked containers, by WM class"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+dependencies = [ "i3ipc>=2.2",]
+
+[project.scripts]
+i3-glue = "i3_glue.main:main"
+
+[tool.setuptools]
+packages = [ "i3_glue",]
